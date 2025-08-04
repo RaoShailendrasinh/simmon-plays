@@ -1,0 +1,39 @@
+body{
+    background-color: aqua;
+    text-align: center;
+    
+}
+.btn {
+    width: 200px;
+    height: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 2rem;
+}
+.box-container {
+    display: flex;
+    justify-content: center; 
+}
+.red {
+    background-color: rgb(218, 82, 82);
+
+}
+.yellow {
+    background-color: rgb(233, 233, 32);
+}
+
+.green {
+    background-color: rgb(26, 216, 26);
+}
+
+.purple{
+    background-color: rgb(212, 30, 212);
+}
+
+.flash {
+    background-color: white;
+}
+
+.userFlash{
+    background-color: #121212;
+}
